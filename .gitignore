@@ -2,3 +2,5 @@
 /build
 /games
 tools/android-shell/
+android/shell/sdl2/
+android/shell/sdl3/
